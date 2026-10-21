@@ -1,4 +1,4 @@
-## Olá, me chamo Felipe e sou um Desenvolvedor fullstack Júnior 👋
+## Olá, me chamo Felipe e sou um Desenvolvedor Back end Júnior 👋
 
  estudante de **Sistema de Informaçao** na Uninter fascinado em Desenvolver sistemas, resolver problemas e implementar novas idéias
 
