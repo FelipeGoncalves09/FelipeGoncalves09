@@ -12,8 +12,9 @@
 - **Banco de Dados:** MySQL, SQLite.
 - **Outros:** Git, GitHub, Modelagem de dados (CRUD)
 ## Meus Projetos de Destaque
-- **[Sistema de Manutenção](https://github.com/FelipeGoncalves09/Sistema-de-Manuten-ao):** CRUD completo em PHP para registro de máquinas industriais.
-- **[To-Do List com Login](https://github.com/FelipeGoncalves09/To-do-list-Flask-SqlAlchemy):** Aplicação Flask com sistema de autenticação e persistência de dados.
+
+- **[Biblioteca API](https://github.com/FelipeGoncalves09/Biblioteca-api):** CRUD completo em PHP para registro de máquinas industriais.
+- **[Restaurante API](https://github.com/FelipeGoncalves09/restaurante-api):** Aplicação Flask com sistema de autenticação e persistência de dados.
 - ### 📈 Estatísticas do GitHub
 ### Minha Stack
 <div id="header" align="left">
